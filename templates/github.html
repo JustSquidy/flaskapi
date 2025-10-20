@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h1>Github Info For User: {{ user_info.login }}</h1>
+
+<p> User's name {{ user_info.name }} </p>
+
+<p> Public repository count: {{ user_info.public_repos }} </p>
+
+<p><a href="{{ user_info.home_page }}">View users repositories at GitHub </a></p>
+
+<p> 
+<img src="{{ user_info.avatar_url }}">
+</p>
+
+<p> Do you want to see another user? <a href="/"> Go Back to home page</a></p>
+
+<p><a href="https://github.com"> Visit GitHub's website!</a></p>
+
+{% endblock %}
